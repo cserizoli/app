@@ -1,0 +1,14 @@
+{
+  "name": "Orbit Tracker – kiutalásnapló",
+  "short_name": "Orbit Tracker",
+  "description": "Orbit Exchange kiutalások és befizetések kézi naplózása",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#0b111a",
+  "theme_color": "#101722",
+  "icons": [
+    { "src": "./icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any maskable" },
+    { "src": "./icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }
+  ]
+}
